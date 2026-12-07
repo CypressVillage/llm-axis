@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="从 Transformer 出发，循着关键论文与工业应用，回看大语言模型的演进。">
+  <title>LLM ATLAS / 大语言模型演进地图</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="papers.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#timeline">跳到时间轴</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="LLM Atlas 首页"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="currentColor"/></svg></span>LLM<span class="brand-light">ATLAS</span></a>
+      <label class="search"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.3" stroke="currentColor" stroke-width="1.5"/><path d="m12.5 12.5 4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><input type="search" id="search" placeholder="搜索论文或技术…" aria-label="搜索论文或技术" aria-controls="events"><kbd aria-hidden="true">/</kbd></label>
+    </div>
+    <div class="shell toolbar"><div id="filters" class="filters" role="group" aria-label="按技术主题筛选"></div></div>
+  </header>
+  <main id="top" class="shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow mono"><span></span> LLM EVOLUTION INDEX <i></i> VOL. 01</div>
+        <h1 id="hero-title">大语言模型<br><em>演进地图<span>.</span></em></h1>
+        <p>从 Transformer 到推理模型，沿着关键论文，<br class="desktop-break">看懂大语言模型如何一步步走向工业应用。</p>
+        <a class="start" href="#timeline">探索时间轴 <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2.5v10m-4-4 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg id="atlas" viewBox="0 0 520 330" fill="none">
+          <defs><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0v26" stroke="#bd7950" stroke-opacity=".25" stroke-width="1"/></pattern><radialGradient id="halo"><stop stop-color="#f79854" stop-opacity=".28"/><stop offset="1" stop-color="#f79854" stop-opacity="0"/></radialGradient><linearGradient id="wire" x1="91" y1="257" x2="420" y2="44" gradientUnits="userSpaceOnUse"><stop stop-color="#9e3d0c"/><stop offset=".48" stop-color="#cc530d"/><stop offset="1" stop-color="#e67e34"/></linearGradient><radialGradient id="fade"><stop offset=".35" stop-color="white"/><stop offset="1" stop-color="black"/></radialGradient><mask id="gridfade"><ellipse cx="260" cy="162" rx="285" ry="185" fill="url(#fade)"/></mask></defs>
+          <rect x="6" y="5" width="508" height="312" fill="url(#grid)" mask="url(#gridfade)"/>
+          <ellipse cx="267" cy="160" rx="219" ry="160" fill="url(#halo)"/>
+          <path d="M260 21v282M48 163h423" stroke="#aa3f08" stroke-opacity=".27" stroke-dasharray="3 6"/>
+          <ellipse cx="266" cy="160" rx="199" ry="98" transform="rotate(-24 266 160)" stroke="#bf5819" stroke-opacity=".46" stroke-dasharray="3 5"/>
+          <ellipse cx="266" cy="160" rx="219" ry="112" transform="rotate(-24 266 160)" stroke="#bf5819" stroke-opacity=".25"/>
+          <g id="mesh" stroke="url(#wire)"></g>
+          <g stroke="var(--accent)"><path d="M109 187H80l-17 17H29m381-86h29l18-18h35" stroke-opacity=".6"/><circle cx="109" cy="187" r="3" fill="var(--accent)"/><circle cx="410" cy="118" r="3" fill="var(--accent)"/><path d="M53 61h12m-6-6v12m404 186h12m-6-6v12" stroke-opacity=".62"/></g>
+          <g class="art-text" fill="#86583e"><text x="26" y="219">01 / ATTENTION</text><text x="401" y="86">02 / REASONING</text><text x="330" y="302">FIG. 01 — MODEL SPACE</text></g>
+        </svg>
+      </div>
+    </section>
+
+    <section id="timeline" class="timeline" aria-labelledby="timeline-title">
+      <div class="section-head">
+        <div><div class="section-kicker mono"><b>01</b><span></span> THE TIMELINE</div><h2 id="timeline-title">里程碑时间轴</h2></div>
+      </div>
+      <div class="timeline-layout"><div id="events" class="events"></div><aside class="year-index" aria-label="按年份跳转"><div class="year-inner"><div class="mono index-label">年份索引 <span>/ INDEX</span></div><nav id="years" aria-label="年份索引"></nav></div></aside></div>
+      <noscript>时间轴需要启用 JavaScript 才能显示。</noscript>
+    </section>
+  </main>
+  <footer class="shell footer" id="about"><div><strong>LLM ATLAS</strong><p>精选有代表性的技术节点，并非完整论文目录。时间以论文或技术报告的首次公开月份为准；落地案例可能晚于论文。</p></div><a href="#top">回到顶部 ↑</a></footer>
+</body>
+</html>
