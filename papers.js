@@ -36,6 +36,12 @@ const papers = [
     use: 'GPT-4 技术报告用小规模训练拟合扩展规律，预测最终模型的损失。', evidence: 'https://arxiv.org/abs/2303.08774'
   },
   {
+    date: '2020.02', name: 'Pre-Norm · 前置层归一化', cat: 'architecture', org: '微软研究院 / 中科院计算所 / 北京大学等',
+    paper: 'On Layer Normalization in the Transformer Architecture', id: '2002.04745',
+    desc: '对比在残差相加后归一化的 Post-Norm 与在注意力、前馈子层输入处归一化的 Pre-Norm。论文分析表明，Pre-Norm 在初始化时能缓解输出端梯度过大的问题，实验中省去学习率预热也能达到相近效果。',
+    use: 'Meta 的 LLaMA 也采用前置归一化，在每个子层的输入处使用 RMSNorm。', evidence: 'https://arxiv.org/abs/2302.13971'
+  },
+  {
     date: '2020.05', name: 'GPT-3 · 上下文学习', cat: 'training', org: 'OpenAI',
     paper: 'Language Models are Few-Shot Learners', id: '2005.14165',
     desc: '用 1750 亿参数模型展示少样本上下文学习：把示例放进提示，不更新权重，也能完成多类任务。',
